@@ -1,0 +1,10 @@
+collection_name : agent   #数据库库名
+persist_directory : chroma_db  #数据库路径
+k : 3   #返回的减检索数
+data_path : data   #检索的数据
+md5_hex_store : md5.text   #生成的MD5文件名
+allow_knowledge_file_type : ['.txt', '.pdf']     #允许被加载到数据库里的文件类型
+
+chunk_size : 200   #分段字数
+chunk_overlap : 20   #重复字数
+separators: ['\n\n','\n','。','！','?','.','？','!',' ','']  #分隔符

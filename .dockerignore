@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 虚拟环境
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# 日志（保留目录但忽略日志文件）
+logs/*.log
+
+# 运行时数据（这些通过 volume 挂载，不打包进镜像）
+chroma_db/
+md5.text
+
+# OS
+.DS_Store
+Thumbs.db

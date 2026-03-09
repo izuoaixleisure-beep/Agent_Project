@@ -1,0 +1,2 @@
+chat_model_name : qwen3-max    #聊天模型
+embedding_model_name : text-embedding-v4   #嵌入模型

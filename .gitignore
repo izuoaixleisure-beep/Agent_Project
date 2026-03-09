@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+chroma_db/
+md5.text
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker（可选，如果你想分享Docker配置就保留）
+# Dockerfile
+# docker-compose.yml
+# .dockerignore
